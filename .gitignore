@@ -1,0 +1,60 @@
+# Project-generated verification artifacts
+/build/
+/results/
+/equiv_result/
+/.incremental_eqy_inputs/
+/*.discovery.eqy
+/*.selected.eqy
+
+# Large Yosys JSON exports derived from data/large/*.v
+/data/large/*.json
+
+# Machine-specific environment diagnostics
+/ENV_CHECK.txt
+
+# Python bytecode, caches, test output, and packaging artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.hypothesis/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+dist/
+*.egg-info/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# EDA logs and waveforms created outside the configured work directories
+*.log
+*.vcd
+*.fst
+*.vpd
+*.wlf
+*.lxt
+*.lxt2
+
+# Editor, OS, and temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
